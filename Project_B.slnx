@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Project_B.Tests/Project_B.Tests.csproj" />
+  <Project Path="Project_B/Project_B.csproj" />
+</Solution>
